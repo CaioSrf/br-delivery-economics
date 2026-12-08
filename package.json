@@ -4,6 +4,14 @@
   "description": "Framework-agnostic unit economics for Brazilian food delivery marketplaces such as iFood and 99Food.",
   "license": "MIT",
   "author": "Caio Freitas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CaioSrf/br-delivery-economics.git"
+  },
+  "homepage": "https://github.com/CaioSrf/br-delivery-economics#readme",
+  "bugs": {
+    "url": "https://github.com/CaioSrf/br-delivery-economics/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",

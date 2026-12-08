@@ -6,6 +6,7 @@ Calculate the real payout of a delivery order, the contribution margin after
 your own costs, the break-even point, and the menu price needed to hit a target
 margin — with iFood, 99Food, or your own channel.
 
+[![GitHub](https://img.shields.io/badge/GitHub-CaioSrf%2Fbr--delivery--economics-181717?logo=github)](https://github.com/CaioSrf/br-delivery-economics)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Why this library exists
@@ -382,7 +383,7 @@ statement, and accountant.
 Contributions are welcome.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/CaioSrf/br-delivery-economics.git
 cd br-delivery-economics
 npm install
 npm test
